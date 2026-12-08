@@ -23,7 +23,7 @@ I will follow these steps when handling security reports:
 
 ## Scope
 
-This security policy applies to all repositories owned by @jsparkdev.
+This security policy applies to all repositories owned by @trueberryless.
 
 ## Supported Versions
 
